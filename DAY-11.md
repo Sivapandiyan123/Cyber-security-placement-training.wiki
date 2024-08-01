@@ -3,7 +3,8 @@ STEP 1: OPEN VISUAL STUDIO CODE
 ![Screenshot (91)](https://github.com/user-attachments/assets/08c8547b-b987-428e-b274-550fd64ee147)
 
 STEP 2: ADD LIVE SERVER EXTENTION 
-![Screenshot (90)](https://github.com/user-attachments/assets/c0189f2a-1b82-45d2-81a9-4a0e60e2207c)
+![Screenshot (92)](https://github.com/user-attachments/assets/65c5f912-6a13-40ea-9d3a-bd88b82ba897)
+
 
 STEP 3: INSET THE CODE IN THE HTML FOR OPEN THE LOGIN BAGE 
 ![Screenshot (86)](https://github.com/user-attachments/assets/bdfe74c8-78a7-49e7-aad4-58a3261857c3)
